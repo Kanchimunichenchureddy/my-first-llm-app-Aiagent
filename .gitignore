@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets (NEVER PUSH THESE)
+.env
+
+# Others
+.DS_Store
